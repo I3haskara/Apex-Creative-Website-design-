@@ -1,0 +1,10 @@
+{
+  "name": "apex-digital-experience",
+  "version": "1.0.0",
+  "description": "The AI-Orchestration config",
+  "orchestration": {
+    "engine": "InteractiveScanner",
+    "theme": "luxury",
+    "version": "v1.0-alpha"
+  }
+}
